@@ -1,0 +1,40 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Student Registration</title><link rel="stylesheet" href="style.css"></head><body>
+<nav><b>Student Portal</b><span><a href="index.html">Register</a><a href="records.php">Registrations</a><button type="button" id="theme">Dark / Light</button></span></nav>
+<header class="hero"><p>PES Institute of Technology and Management, Shivamogga</p><h1>Student Registration 2026&ndash;27</h1><small>Department of Computer Science and Engineering | Web Technology Lab project</small></header>
+<main>
+<section class="card">
+<ol class="steps"><li>Personal</li><li>Academic</li><li>Address</li><li>Review</li></ol>
+<div class="bar"><span id="fill"></span></div>
+<form id="regForm" action="register.php" method="post" novalidate>
+<div class="step">
+  <h2>Personal details</h2>
+  <label class="">Full name<input name="name" type="text"></label>
+  <label class="">Email<input name="email" type="email"></label>
+  <label class="">Phone<input name="phone" type="tel" maxlength="10"></label>
+  <label class="">Date of birth<input name="dob" type="date"></label>
+  <label>Gender<select name="gender"><option value="">Select</option><option>Female</option><option>Male</option><option>Other</option></select></label>
+</div>
+<div class="step">
+  <h2>Academic details</h2>
+  <label class="">USN<input name="usn" type="text" maxlength="10" placeholder="4PM24CS001"></label>
+  <label>Branch<select name="branch"><option value="">Select</option><option>Computer Science</option><option>Information Science</option><option>Electronics</option><option>Mechanical</option><option>Civil</option></select></label>
+  <label>Semester<select name="semester"><option value="">Select</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option></select></label>
+  <fieldset class="wide"><legend>Skills (optional)</legend><label class="chip"><input type="checkbox" name="skills[]" value="HTML"> HTML</label><label class="chip"><input type="checkbox" name="skills[]" value="CSS"> CSS</label><label class="chip"><input type="checkbox" name="skills[]" value="JavaScript"> JavaScript</label><label class="chip"><input type="checkbox" name="skills[]" value="PHP"> PHP</label><label class="chip"><input type="checkbox" name="skills[]" value="Java"> Java</label><label class="chip"><input type="checkbox" name="skills[]" value="Python"> Python</label></fieldset>
+</div>
+<div class="step">
+  <h2>Address details</h2>
+  <label class="wide">Address<textarea name="address" rows="3"></textarea></label>
+  <label class="">City<input name="city" type="text"></label>
+  <label class="">PIN code<input name="pincode" type="text" maxlength="6"></label>
+</div>
+<div class="step">
+  <h2>Review and submit</h2>
+  <table class="wide" id="review"></table>
+  <label class="wide check"><input type="checkbox" id="agree"> I confirm these details are correct</label>
+</div>
+<p class="actions"><button type="button" class="btn alt" id="back">Back</button><button type="button" class="btn alt" id="clear">Clear form</button><button type="button" class="btn" id="next">Next</button><button type="submit" class="btn" id="send">Submit</button></p>
+</form>
+</section>
+</main>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="script.js"></script></body></html>
